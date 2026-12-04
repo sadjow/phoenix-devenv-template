@@ -20,7 +20,7 @@ config :phoenix_devenv, PhoenixDevenvWeb.Endpoint,
     layout: false
   ],
   pubsub_server: PhoenixDevenv.PubSub,
-  live_view: [signing_salt: "1CDa0y+1"]
+  live_view: [signing_salt: "ZdRW78+H"]
 
 # Configure LiveView
 config :phoenix_live_view,
