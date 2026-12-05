@@ -23,7 +23,7 @@ config :phoenix_devenv, PhoenixDevenvWeb.Endpoint,
   check_origin: false,
   code_reloader: true,
   debug_errors: true,
-  secret_key_base: "6O+HXKDyUzby1fXULboF3v4KRjIsXsxp++ehmO641JE1u64OeE+rrMSR1Tt/qefz",
+  secret_key_base: "4Qc4ruGJtS7oRaO08TN8XAAMuiQxmaKz2yq3+wXqzlN8+Em9JoE/peUz5tBrXxul",
   watchers: [
     esbuild: {Esbuild, :install_and_run, [:phoenix_devenv, ~w(--sourcemap=inline --watch)]},
     tailwind: {Tailwind, :install_and_run, [:phoenix_devenv, ~w(--watch)]}
