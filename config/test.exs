@@ -17,7 +17,7 @@ config :phoenix_devenv, PhoenixDevenv.Repo,
 # you can enable the server option below.
 config :phoenix_devenv, PhoenixDevenvWeb.Endpoint,
   http: [ip: {127, 0, 0, 1}, port: 4002],
-  secret_key_base: "rrSPJ2NMCgy88t77mIiW2plpJN15HuBe+wnPRTw8NobK7kZmFyAQJQdGEGalHhPp",
+  secret_key_base: "h/lLEIKZg0ilJgOalrqVbXC8kIvAPbkygCM151/oh+XK3ZmxyNGnxFZytfiqXFyJ",
   server: false
 
 # In test we don't send emails
